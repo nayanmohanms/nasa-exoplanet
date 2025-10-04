@@ -1,0 +1,8 @@
+{
+  "classes": [
+    "CANDIDATE",
+    "CONFIRMED",
+    "FALSE POSITIVE",
+    "REFUTED"
+  ]
+}
